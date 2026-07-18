@@ -1,0 +1,636 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;DJ ShmartWun — Hip-Hop, R&amp;amp;B &amp;amp; Open Format DJ | Tri-State Area&lt;/title&gt;</p>
+<p class="p1">&lt;meta name="description" content="DJ ShmartWun — open format DJ spinning hip-hop, R&amp;B and more for clubs, private events and parties across Yonkers and the NY/NJ/CT tri-state area."&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Work+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">  :root{</p>
+<p class="p1">    --black: #0a0a0a;</p>
+<p class="p1">    --charcoal: #1c1c1c;</p>
+<p class="p1">    --charcoal-2: #262626;</p>
+<p class="p1">    --gold: #d43838;</p>
+<p class="p1">    --gold-bright: #ff6b6b;</p>
+<p class="p1">    --gold-dim: #5c1616;</p>
+<p class="p1">    --white: #f2f0ee;</p>
+<p class="p1">    --white-dim: #a8a29e;</p>
+<p class="p1">    --line: rgba(212,56,56,0.26);</p>
+<p class="p1">    --radius: 2px;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  *{ box-sizing: border-box; }</p>
+<p class="p1">  html{ scroll-behavior: smooth; }</p>
+<p class="p1">  @media (prefers-reduced-motion: reduce){</p>
+<p class="p1">    html{ scroll-behavior: auto; }</p>
+<p class="p1">    *{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  body{</p>
+<p class="p1">    margin:0;</p>
+<p class="p1">    background: var(--black);</p>
+<p class="p1">    color: var(--white);</p>
+<p class="p1">    font-family: 'Work Sans', sans-serif;</p>
+<p class="p1">    -webkit-font-smoothing: antialiased;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  h1,h2,h3, .display{</p>
+<p class="p1">    font-family: 'Anton', sans-serif;</p>
+<p class="p1">    font-weight: 400;</p>
+<p class="p1">    letter-spacing: 0.01em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    color: var(--white);</p>
+<p class="p1">    margin: 0;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  .eyebrow{</p>
+<p class="p1">    font-family: 'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.72rem;</p>
+<p class="p1">    letter-spacing: 0.22em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    color: var(--gold);</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  a{ color: inherit; }</p>
+<p class="p1">  img{ max-width:100%; display:block; }</p>
+<p class="p2"><br></p>
+<p class="p1">  .wrap{ max-width: 1080px; margin: 0 auto; padding: 0 24px; }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Nav ---------- */</p>
+<p class="p1">  header.site{</p>
+<p class="p1">    position: sticky; top:0; z-index: 50;</p>
+<p class="p1">    background: rgba(10,9,8,0.86);</p>
+<p class="p1">    backdrop-filter: blur(8px);</p>
+<p class="p1">    border-bottom: 1px solid var(--line);</p>
+<p class="p1">  }</p>
+<p class="p1">  .nav{</p>
+<p class="p1">    display:flex; align-items:center; justify-content:space-between;</p>
+<p class="p1">    padding: 14px 24px;</p>
+<p class="p1">    max-width: 1080px; margin: 0 auto;</p>
+<p class="p1">  }</p>
+<p class="p1">  .nav-name{</p>
+<p class="p1">    font-family:'Anton', sans-serif;</p>
+<p class="p1">    font-size: 1.05rem;</p>
+<p class="p1">    letter-spacing: 0.06em;</p>
+<p class="p1">  }</p>
+<p class="p1">  .nav-name .accent{ color: var(--gold); }</p>
+<p class="p1">  .nav-links{ display:flex; gap: 28px; list-style:none; margin:0; padding:0; }</p>
+<p class="p1">  .nav-links a{</p>
+<p class="p1">    text-decoration:none;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.75rem;</p>
+<p class="p1">    letter-spacing: 0.12em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">    transition: color .2s ease;</p>
+<p class="p1">    padding-bottom: 2px;</p>
+<p class="p1">    border-bottom: 1px solid transparent;</p>
+<p class="p1">  }</p>
+<p class="p1">  .nav-links a:hover{ color: var(--gold-bright); border-color: var(--gold-dim); }</p>
+<p class="p1">  .nav-cta{</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.72rem;</p>
+<p class="p1">    letter-spacing: 0.1em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    color: var(--black) !important;</p>
+<p class="p1">    background: var(--gold);</p>
+<p class="p1">    padding: 9px 16px;</p>
+<p class="p1">    text-decoration:none;</p>
+<p class="p1">    white-space: nowrap;</p>
+<p class="p1">    transition: background .2s ease;</p>
+<p class="p1">  }</p>
+<p class="p1">  .nav-cta:hover{ background: var(--gold-bright); }</p>
+<p class="p1">  .nav-toggle{ display:none; }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Hero ---------- */</p>
+<p class="p1">  .hero{</p>
+<p class="p1">    position: relative;</p>
+<p class="p1">    padding: 64px 24px 90px;</p>
+<p class="p1">    text-align:center;</p>
+<p class="p1">    overflow: hidden;</p>
+<p class="p1">    border-bottom: 1px solid var(--line);</p>
+<p class="p1">  }</p>
+<p class="p1">  .hero::before{</p>
+<p class="p1">    content:"";</p>
+<p class="p1">    position:absolute; inset:0;</p>
+<p class="p1">    background:</p>
+<p class="p1">      radial-gradient(ellipse at 50% 0%, rgba(212,56,56,0.14), transparent 60%);</p>
+<p class="p1">    pointer-events:none;</p>
+<p class="p1">  }</p>
+<p class="p1">  .hero-logo{</p>
+<p class="p1">    max-width: 620px;</p>
+<p class="p1">    margin: 0 auto 12px;</p>
+<p class="p1">    width: 100%;</p>
+<p class="p1">  }</p>
+<p class="p1">  .hero-sub{</p>
+<p class="p1">    font-family: 'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.9rem;</p>
+<p class="p1">    letter-spacing: 0.08em;</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">    max-width: 520px;</p>
+<p class="p1">    margin: 0 auto 34px;</p>
+<p class="p1">    line-height:1.7;</p>
+<p class="p1">  }</p>
+<p class="p1">  .hero-sub strong{ color: var(--gold-bright); font-weight: 500; }</p>
+<p class="p2"><br></p>
+<p class="p1">  .btn-row{ display:flex; gap:16px; justify-content:center; flex-wrap: wrap; }</p>
+<p class="p1">  .btn{</p>
+<p class="p1">    display:inline-block;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.78rem;</p>
+<p class="p1">    letter-spacing: 0.14em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    text-decoration:none;</p>
+<p class="p1">    padding: 15px 30px;</p>
+<p class="p1">    transition: all .2s ease;</p>
+<p class="p1">    border: 1px solid var(--gold);</p>
+<p class="p1">  }</p>
+<p class="p1">  .btn-solid{ background: var(--gold); color: var(--black); }</p>
+<p class="p1">  .btn-solid:hover{ background: var(--gold-bright); border-color: var(--gold-bright); }</p>
+<p class="p1">  .btn-ghost{ background: transparent; color: var(--gold-bright); }</p>
+<p class="p1">  .btn-ghost:hover{ background: rgba(201,162,39,0.1); }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* Signature: hand-painted gold swoosh divider, echoing the logo mark */</p>
+<p class="p1">  .swoosh{</p>
+<p class="p1">    width: 220px; height: 22px;</p>
+<p class="p1">    margin: 46px auto 0;</p>
+<p class="p1">    display:block;</p>
+<p class="p1">  }</p>
+<p class="p1">  .swoosh path{</p>
+<p class="p1">    fill:none; stroke: var(--gold); stroke-width: 3;</p>
+<p class="p1">    stroke-linecap: round;</p>
+<p class="p1">    stroke-dasharray: 340;</p>
+<p class="p1">    stroke-dashoffset: 340;</p>
+<p class="p1">    animation: draw 1.4s ease forwards .3s;</p>
+<p class="p1">  }</p>
+<p class="p1">  @keyframes draw{ to{ stroke-dashoffset: 0; } }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Section shared ---------- */</p>
+<p class="p1">  section{ padding: 88px 0; border-bottom: 1px solid var(--line); }</p>
+<p class="p1">  section:last-of-type{ border-bottom:none; }</p>
+<p class="p1">  .section-head{ text-align:center; max-width: 620px; margin: 0 auto 52px; }</p>
+<p class="p1">  .section-head h2{ font-size: clamp(1.7rem, 4vw, 2.5rem); margin-top: 10px; }</p>
+<p class="p1">  .section-head p{ color: var(--white-dim); margin-top: 14px; line-height:1.7; }</p>
+<p class="p2"><br></p>
+<p class="p1">  .reveal{ opacity:0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }</p>
+<p class="p1">  .reveal.in{ opacity:1; transform: translateY(0); }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- About ---------- */</p>
+<p class="p1">  .about-grid{</p>
+<p class="p1">    display:grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items:center;</p>
+<p class="p1">  }</p>
+<p class="p1">  .about-copy p{ color: var(--white-dim); line-height:1.85; margin: 0 0 16px; font-size: 1.02rem; }</p>
+<p class="p1">  .about-copy p:last-child{ margin-bottom:0; }</p>
+<p class="p1">  .stat-row{ display:flex; gap: 36px; margin-top: 32px; flex-wrap: wrap; }</p>
+<p class="p1">  .stat{ font-family:'JetBrains Mono', monospace; }</p>
+<p class="p1">  .stat b{ display:block; font-family:'Anton', sans-serif; font-size: 1.5rem; color: var(--gold-bright); font-weight:400; }</p>
+<p class="p1">  .stat span{ font-size: 0.68rem; letter-spacing: 0.1em; text-transform:uppercase; color: var(--white-dim); }</p>
+<p class="p2"><br></p>
+<p class="p1">  .vinyl{</p>
+<p class="p1">    aspect-ratio: 1;</p>
+<p class="p1">    border-radius: 50%;</p>
+<p class="p1">    background:</p>
+<p class="p1">      repeating-radial-gradient(circle at center, #141210 0px, #141210 2px, #0c0a08 3px, #0c0a08 5px);</p>
+<p class="p1">    border: 1px solid var(--line);</p>
+<p class="p1">    position: relative;</p>
+<p class="p1">    max-width: 340px;</p>
+<p class="p1">    margin: 0 auto;</p>
+<p class="p1">    box-shadow: 0 0 60px rgba(212,56,56,0.08);</p>
+<p class="p1">  }</p>
+<p class="p1">  .vinyl::after{</p>
+<p class="p1">    content:"";</p>
+<p class="p1">    position:absolute; top:50%; left:50%;</p>
+<p class="p1">    width: 34%; height: 34%;</p>
+<p class="p1">    transform: translate(-50%,-50%);</p>
+<p class="p1">    border-radius: 50%;</p>
+<p class="p1">    background: radial-gradient(circle, #1c1712 0%, #0c0a08 70%);</p>
+<p class="p1">    border: 1px solid var(--gold-dim);</p>
+<p class="p1">  }</p>
+<p class="p1">  .vinyl::before{</p>
+<p class="p1">    content:"";</p>
+<p class="p1">    position:absolute; top:50%; left:50%;</p>
+<p class="p1">    width: 5%; height: 5%;</p>
+<p class="p1">    transform: translate(-50%,-50%);</p>
+<p class="p1">    border-radius: 50%;</p>
+<p class="p1">    background: var(--gold);</p>
+<p class="p1">    z-index: 2;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Services ---------- */</p>
+<p class="p1">  .service-grid{</p>
+<p class="p1">    display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px;</p>
+<p class="p1">    background: var(--line);</p>
+<p class="p1">    border: 1px solid var(--line);</p>
+<p class="p1">  }</p>
+<p class="p1">  .service{</p>
+<p class="p1">    background: var(--charcoal);</p>
+<p class="p1">    padding: 34px 26px;</p>
+<p class="p1">    transition: background .25s ease;</p>
+<p class="p1">  }</p>
+<p class="p1">  .service:hover{ background: var(--charcoal-2); }</p>
+<p class="p1">  .service .num{ font-family:'JetBrains Mono', monospace; color: var(--gold-dim); font-size: 0.75rem; }</p>
+<p class="p1">  .service h3{ font-size: 1.15rem; margin: 14px 0 10px; }</p>
+<p class="p1">  .service p{ color: var(--white-dim); font-size: 0.92rem; line-height:1.65; margin:0; }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Genres ---------- */</p>
+<p class="p1">  .genre-band{</p>
+<p class="p1">    display:flex; flex-wrap:wrap; gap: 12px; justify-content:center;</p>
+<p class="p1">  }</p>
+<p class="p1">  .genre-pill{</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.78rem;</p>
+<p class="p1">    letter-spacing: 0.08em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    padding: 10px 20px;</p>
+<p class="p1">    border: 1px solid var(--line);</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">  }</p>
+<p class="p1">  .genre-pill.lead{ color: var(--gold-bright); border-color: var(--gold-dim); }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Coverage ---------- */</p>
+<p class="p1">  .coverage{</p>
+<p class="p1">    display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px;</p>
+<p class="p1">    text-align:center;</p>
+<p class="p1">  }</p>
+<p class="p1">  .coverage-item .eyebrow{ display:block; margin-bottom: 10px; }</p>
+<p class="p1">  .coverage-item h3{ font-size: 1.3rem; }</p>
+<p class="p1">  .coverage-item p{ color: var(--white-dim); font-size: 0.88rem; margin-top: 8px; }</p>
+<p class="p1">  .base-note{</p>
+<p class="p1">    text-align:center; margin-top: 46px;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.8rem;</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">    letter-spacing: 0.04em;</p>
+<p class="p1">  }</p>
+<p class="p1">  .base-note b{ color: var(--gold-bright); font-weight:500; }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Booking ---------- */</p>
+<p class="p1">  .book-wrap{</p>
+<p class="p1">    display:grid; grid-template-columns: 0.85fr 1.15fr; gap: 60px;</p>
+<p class="p1">  }</p>
+<p class="p1">  .book-info p{ color: var(--white-dim); line-height:1.8; margin-bottom: 20px; }</p>
+<p class="p1">  .book-steps{ list-style:none; padding:0; margin: 28px 0 0; }</p>
+<p class="p1">  .book-steps li{</p>
+<p class="p1">    display:flex; gap:14px; margin-bottom: 18px;</p>
+<p class="p1">    font-size: 0.92rem; color: var(--white-dim); line-height:1.6;</p>
+<p class="p1">  }</p>
+<p class="p1">  .book-steps b{</p>
+<p class="p1">    font-family:'Anton', sans-serif; color: var(--gold); font-size:1rem; flex-shrink:0; width: 22px;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  form.book{ display:flex; flex-direction:column; gap: 18px; }</p>
+<p class="p1">  .field{ display:flex; flex-direction:column; gap: 8px; }</p>
+<p class="p1">  .field label{</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.7rem;</p>
+<p class="p1">    letter-spacing: 0.12em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">  }</p>
+<p class="p1">  .field input, .field select, .field textarea{</p>
+<p class="p1">    background: var(--charcoal);</p>
+<p class="p1">    border: 1px solid var(--line);</p>
+<p class="p1">    color: var(--white);</p>
+<p class="p1">    padding: 13px 14px;</p>
+<p class="p1">    font-family: 'Work Sans', sans-serif;</p>
+<p class="p1">    font-size: 0.95rem;</p>
+<p class="p1">    border-radius: var(--radius);</p>
+<p class="p1">  }</p>
+<p class="p1">  .field input:focus, .field select:focus, .field textarea:focus{</p>
+<p class="p1">    outline: none;</p>
+<p class="p1">    border-color: var(--gold);</p>
+<p class="p1">  }</p>
+<p class="p1">  .field-row{ display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }</p>
+<p class="p1">  form.book button{</p>
+<p class="p1">    margin-top: 8px;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">    font-size: 0.82rem;</p>
+<p class="p1">    letter-spacing: 0.14em;</p>
+<p class="p1">    text-transform: uppercase;</p>
+<p class="p1">    background: var(--gold);</p>
+<p class="p1">    color: var(--black);</p>
+<p class="p1">    border: none;</p>
+<p class="p1">    padding: 16px;</p>
+<p class="p1">    cursor:pointer;</p>
+<p class="p1">    transition: background .2s ease;</p>
+<p class="p1">  }</p>
+<p class="p1">  form.book button:hover{ background: var(--gold-bright); }</p>
+<p class="p1">  .form-note{ font-size: 0.75rem; color: var(--white-dim); font-family:'JetBrains Mono', monospace; }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Footer ---------- */</p>
+<p class="p1">  footer{ padding: 56px 0 40px; text-align:center; }</p>
+<p class="p1">  footer .nav-name{ justify-content:center; margin-bottom: 18px; display:flex; }</p>
+<p class="p1">  .social-row{</p>
+<p class="p1">    display:flex; gap: 22px; justify-content:center; margin: 22px 0;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace; font-size: 0.75rem;</p>
+<p class="p1">    letter-spacing: 0.08em; text-transform:uppercase;</p>
+<p class="p1">    color: var(--white-dim);</p>
+<p class="p1">  }</p>
+<p class="p1">  .social-row .soon{ color: var(--gold-dim); }</p>
+<p class="p1">  footer .contact-email{</p>
+<p class="p1">    color: var(--gold-bright); text-decoration:none;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace; font-size: 0.92rem;</p>
+<p class="p1">  }</p>
+<p class="p1">  footer .fine{</p>
+<p class="p1">    margin-top: 28px; font-size: 0.72rem; color: #55503f;</p>
+<p class="p1">    font-family:'JetBrains Mono', monospace;</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  /* ---------- Responsive ---------- */</p>
+<p class="p1">  @media (max-width: 860px){</p>
+<p class="p1">    .about-grid, .book-wrap{ grid-template-columns: 1fr; }</p>
+<p class="p1">    .about-grid{ gap: 40px; }</p>
+<p class="p1">    .vinyl{ max-width: 220px; order:-1; }</p>
+<p class="p1">    .service-grid{ grid-template-columns: 1fr 1fr; }</p>
+<p class="p1">    .coverage{ grid-template-columns: 1fr; gap: 28px; }</p>
+<p class="p1">    .field-row{ grid-template-columns: 1fr; }</p>
+<p class="p1">    .nav-links{ display:none; }</p>
+<p class="p1">  }</p>
+<p class="p1">  @media (max-width: 480px){</p>
+<p class="p1">    .service-grid{ grid-template-columns: 1fr; }</p>
+<p class="p1">    .btn-row{ flex-direction:column; align-items:stretch; }</p>
+<p class="p1">    .btn{ text-align:center; }</p>
+<p class="p1">  }</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header class="site"&gt;</p>
+<p class="p1">  &lt;div class="nav"&gt;</p>
+<p class="p1">    &lt;div class="nav-name"&gt;DJ SHMART&lt;span class="accent"&gt;WUN&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1">    &lt;ul class="nav-links"&gt;</p>
+<p class="p1">      &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1">      &lt;li&gt;&lt;a href="#services"&gt;Services&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1">      &lt;li&gt;&lt;a href="#equipment"&gt;Equipment&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1">      &lt;li&gt;&lt;a href="#coverage"&gt;Coverage&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1">      &lt;li&gt;&lt;a href="#book"&gt;Book&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1">    &lt;/ul&gt;</p>
+<p class="p1">    &lt;a class="nav-cta" href="#book"&gt;Book a Call&lt;/a&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p1">  &lt;img class="hero-logo" src="assets/logo-red.png" alt="DJ ShmartWun logo — red crown, brush script lettering, NYC skyline"&gt;</p>
+<p class="p1">  &lt;p class="hero-sub"&gt;Open format DJ spinning &lt;strong&gt;hip-hop &amp;amp; R&amp;amp;B&lt;/strong&gt; at the core — based in Yonkers, booked across the &lt;strong&gt;tri-state area&lt;/strong&gt;.&lt;/p&gt;</p>
+<p class="p1">  &lt;div class="btn-row"&gt;</p>
+<p class="p1">    &lt;a class="btn btn-solid" href="#book"&gt;Book a Call&lt;/a&gt;</p>
+<p class="p1">    &lt;a class="btn btn-ghost" href="#services"&gt;See Services&lt;/a&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">  &lt;svg class="swoosh" viewBox="0 0 220 22" aria-hidden="true"&gt;</p>
+<p class="p1">    &lt;path d="M4 14 C 60 2, 100 20, 140 8 S 200 4, 216 12"/&gt;</p>
+<p class="p1">  &lt;/svg&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="about"&gt;</p>
+<p class="p1">  &lt;div class="wrap about-grid"&gt;</p>
+<p class="p1">    &lt;div class="about-copy reveal"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;About&lt;/span&gt;</p>
+<p class="p1">      &lt;h2 style="margin-top:10px; font-size: clamp(1.7rem, 4vw, 2.3rem);"&gt;Based in Yonkers.&lt;br&gt;Tri-state trusted.&lt;/h2&gt;</p>
+<p class="p1">      &lt;p style="margin-top:22px;"&gt;DJ ShmartWun is a diversified, world-traveled, open format DJ based in Yonkers, New York, reading a room and moving between hip-hop, R&amp;amp;B and whatever else keeps a crowd on the floor.&lt;/p&gt;</p>
+<p class="p1">      &lt;p&gt;From intimate private parties to nightlife sets, every set is built around the people in the room — not a fixed playlist.&lt;/p&gt;</p>
+<p class="p1">      &lt;div class="stat-row"&gt;</p>
+<p class="p1">        &lt;div class="stat"&gt;&lt;b&gt;NY / NJ / CT&lt;/b&gt;&lt;span&gt;Tri-State Coverage&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1">        &lt;div class="stat"&gt;&lt;b&gt;Open Format&lt;/b&gt;&lt;span&gt;Hip-Hop · R&amp;amp;B · More&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1">        &lt;div class="stat"&gt;&lt;b&gt;15 Min&lt;/b&gt;&lt;span&gt;Free Booking Call&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="reveal"&gt;</p>
+<p class="p1">      &lt;div class="vinyl"&gt;&lt;/div&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="services"&gt;</p>
+<p class="p1">  &lt;div class="wrap"&gt;</p>
+<p class="p1">    &lt;div class="section-head reveal"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;What I Do&lt;/span&gt;</p>
+<p class="p1">      &lt;h2&gt;Services&lt;/h2&gt;</p>
+<p class="p1">      &lt;p&gt;Every booking starts with a conversation, so the set gets built around the actual event — not a template.&lt;/p&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="service-grid"&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;01&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Clubs &amp;amp; Nightlife&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;High-energy open format sets built for a club crowd — hip-hop and R&amp;amp;B at the core, mixed live.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;02&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Private Parties&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Birthdays, anniversaries, house parties — sets sized to the space and tailored to the crowd.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;03&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Corporate &amp;amp; Custom&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Corporate events, brand activations and one-off requests — reach out with the details and let's talk it through.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="genres"&gt;</p>
+<p class="p1">  &lt;div class="wrap"&gt;</p>
+<p class="p1">    &lt;div class="section-head reveal" style="margin-bottom:36px;"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;Sound&lt;/span&gt;</p>
+<p class="p1">      &lt;h2&gt;Genres&lt;/h2&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="genre-band reveal"&gt;</p>
+<p class="p1">      &lt;span class="genre-pill lead"&gt;Hip-Hop&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill lead"&gt;R&amp;amp;B&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Open Format&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Top 40&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Afrobeats&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Reggae / Dancehall&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Old School&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="genre-pill"&gt;Latin&lt;/span&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="equipment"&gt;</p>
+<p class="p1">  &lt;div class="wrap"&gt;</p>
+<p class="p1">    &lt;div class="section-head reveal"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;Beyond The Mix&lt;/span&gt;</p>
+<p class="p1">      &lt;h2&gt;Additional Equipment &amp;amp; Services Provided&lt;/h2&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="service-grid"&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;01&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Microphone&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Wireless mic available for toasts, announcements and MC use.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;02&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Lighting&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Uplighting and dance floor lighting to set the room.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;03&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Fog / Smoke&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Fog and smoke effects for entrances and big moments.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="service reveal"&gt;</p>
+<p class="p1">        &lt;span class="num"&gt;04&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;MC Services&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Full event hosting — introductions, announcements and keeping things on schedule.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;p class="base-note reveal"&gt;*Additional charges apply&lt;/p&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="coverage"&gt;</p>
+<p class="p1">  &lt;div class="wrap"&gt;</p>
+<p class="p1">    &lt;div class="section-head reveal"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;Where I Play&lt;/span&gt;</p>
+<p class="p1">      &lt;h2&gt;Tri-State Coverage&lt;/h2&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="coverage"&gt;</p>
+<p class="p1">      &lt;div class="coverage-item reveal"&gt;</p>
+<p class="p1">        &lt;span class="eyebrow"&gt;New York&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Home Base&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Yonkers, Westchester, NYC and beyond.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="coverage-item reveal"&gt;</p>
+<p class="p1">        &lt;span class="eyebrow"&gt;New Jersey&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Full Coverage&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Available for events across the state.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">      &lt;div class="coverage-item reveal"&gt;</p>
+<p class="p1">        &lt;span class="eyebrow"&gt;Connecticut&lt;/span&gt;</p>
+<p class="p1">        &lt;h3&gt;Full Coverage&lt;/h3&gt;</p>
+<p class="p1">        &lt;p&gt;Available for events across the state.&lt;/p&gt;</p>
+<p class="p1">      &lt;/div&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;p class="base-note reveal"&gt;Based in &lt;b&gt;Yonkers, NY&lt;/b&gt; — booking events throughout the tri-state area.&lt;/p&gt;</p>
+<p class="p1">    &lt;p class="base-note reveal" style="margin-top:8px;"&gt;*Distance fees may apply&lt;/p&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="book"&gt;</p>
+<p class="p1">  &lt;div class="wrap book-wrap"&gt;</p>
+<p class="p1">    &lt;div class="book-info reveal"&gt;</p>
+<p class="p1">      &lt;span class="eyebrow"&gt;Book&lt;/span&gt;</p>
+<p class="p1">      &lt;h2 style="margin-top:10px; font-size: clamp(1.7rem, 4vw, 2.3rem);"&gt;Let's talk&lt;br&gt;details.&lt;/h2&gt;</p>
+<p class="p1">      &lt;p style="margin-top:22px;"&gt;Fill out the form and you'll hear back to set up a free 15-minute call — that's where we go over your date, venue, vibe and any specific requests before anything's locked in.&lt;/p&gt;</p>
+<p class="p1">      &lt;ul class="book-steps"&gt;</p>
+<p class="p1">        &lt;li&gt;&lt;b&gt;01&lt;/b&gt; Send over your event details&lt;/li&gt;</p>
+<p class="p1">        &lt;li&gt;&lt;b&gt;02&lt;/b&gt; Get a reply to schedule a 15-min call&lt;/li&gt;</p>
+<p class="p1">        &lt;li&gt;&lt;b&gt;03&lt;/b&gt; Go over music, timeline &amp;amp; requests together&lt;/li&gt;</p>
+<p class="p1">      &lt;/ul&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;div class="reveal"&gt;</p>
+<p class="p1">      &lt;form class="book" id="bookForm"&gt;</p>
+<p class="p1">        &lt;div class="field-row"&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="name"&gt;Name&lt;/label&gt;</p>
+<p class="p1">            &lt;input type="text" id="name" required&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="email"&gt;Email&lt;/label&gt;</p>
+<p class="p1">            &lt;input type="email" id="email" required&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">        &lt;/div&gt;</p>
+<p class="p1">        &lt;div class="field-row"&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="phone"&gt;Phone Number&lt;/label&gt;</p>
+<p class="p1">            &lt;input type="tel" id="phone" required placeholder="For the booking call"&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="eventType"&gt;Event Type&lt;/label&gt;</p>
+<p class="p1">            &lt;select id="eventType"&gt;</p>
+<p class="p1">              &lt;option&gt;Club / Nightlife&lt;/option&gt;</p>
+<p class="p1">              &lt;option&gt;Private Party&lt;/option&gt;</p>
+<p class="p1">              &lt;option&gt;Corporate&lt;/option&gt;</p>
+<p class="p1">              &lt;option&gt;Other&lt;/option&gt;</p>
+<p class="p1">            &lt;/select&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">        &lt;/div&gt;</p>
+<p class="p1">        &lt;div class="field-row"&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="eventDate"&gt;Event Date&lt;/label&gt;</p>
+<p class="p1">            &lt;input type="date" id="eventDate"&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">          &lt;div class="field"&gt;</p>
+<p class="p1">            &lt;label for="location"&gt;Event Location (City / State)&lt;/label&gt;</p>
+<p class="p1">            &lt;input type="text" id="location" placeholder="e.g. Stamford, CT"&gt;</p>
+<p class="p1">          &lt;/div&gt;</p>
+<p class="p1">        &lt;/div&gt;</p>
+<p class="p1">        &lt;div class="field"&gt;</p>
+<p class="p1">          &lt;label for="message"&gt;Tell me about the event&lt;/label&gt;</p>
+<p class="p1">          &lt;textarea id="message" rows="4" placeholder="Vibe, guest count, must-play songs, anything else..."&gt;&lt;/textarea&gt;</p>
+<p class="p1">        &lt;/div&gt;</p>
+<p class="p1">        &lt;button type="submit"&gt;Send &amp;amp; Request Call&lt;/button&gt;</p>
+<p class="p1">        &lt;p class="form-note"&gt;This opens your email app with everything filled in — sent straight to jmart7290@shmartwunent.com.&lt;/p&gt;</p>
+<p class="p1">      &lt;/form&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1">  &lt;div class="wrap"&gt;</p>
+<p class="p1">    &lt;div class="nav-name"&gt;DJ SHMART&lt;span class="accent" style="color:var(--gold)"&gt;WUN&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1">    &lt;a class="contact-email" href="mailto:jmart7290@shmartwunent.com"&gt;jmart7290@shmartwunent.com&lt;/a&gt;</p>
+<p class="p1">    &lt;div class="social-row"&gt;</p>
+<p class="p1">      &lt;span class="soon"&gt;Instagram — coming soon&lt;/span&gt;</p>
+<p class="p1">      &lt;span class="soon"&gt;Facebook — coming soon&lt;/span&gt;</p>
+<p class="p1">    &lt;/div&gt;</p>
+<p class="p1">    &lt;p class="fine"&gt;© &lt;span id="year"&gt;&lt;/span&gt; DJ ShmartWun. Based in Yonkers, NY — serving the tri-state area.&lt;/p&gt;</p>
+<p class="p1">  &lt;/div&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">  document.getElementById('year').textContent = new Date().getFullYear();</p>
+<p class="p2"><br></p>
+<p class="p1">  // Scroll reveal</p>
+<p class="p1">  const revealEls = document.querySelectorAll('.reveal');</p>
+<p class="p1">  if ('IntersectionObserver' in window){</p>
+<p class="p1">    const io = new IntersectionObserver((entries)=&gt;{</p>
+<p class="p1">      entries.forEach(e=&gt;{</p>
+<p class="p1">        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }</p>
+<p class="p1">      });</p>
+<p class="p1">    }, { threshold: 0.15 });</p>
+<p class="p1">    revealEls.forEach(el=&gt;io.observe(el));</p>
+<p class="p1">  } else {</p>
+<p class="p1">    revealEls.forEach(el=&gt;el.classList.add('in'));</p>
+<p class="p1">  }</p>
+<p class="p2"><br></p>
+<p class="p1">  // Booking form -&gt; mailto</p>
+<p class="p1">  document.getElementById('bookForm').addEventListener('submit', function(e){</p>
+<p class="p1">    e.preventDefault();</p>
+<p class="p1">    const name = document.getElementById('name').value;</p>
+<p class="p1">    const email = document.getElementById('email').value;</p>
+<p class="p1">    const phone = document.getElementById('phone').value;</p>
+<p class="p1">    const eventType = document.getElementById('eventType').value;</p>
+<p class="p1">    const eventDate = document.getElementById('eventDate').value;</p>
+<p class="p1">    const location = document.getElementById('location').value;</p>
+<p class="p1">    const message = document.getElementById('message').value;</p>
+<p class="p2"><br></p>
+<p class="p1">    const subject = encodeURIComponent(`Booking Inquiry — ${eventType} — ${name}`);</p>
+<p class="p1">    const body = encodeURIComponent(</p>
+<p class="p1">      `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nEvent Type: ${eventType}\nEvent Date: ${eventDate}\nLocation: ${location}\n\nDetails:\n${message}`</p>
+<p class="p1">    );</p>
+<p class="p1">    window.location.href = `mailto:jmart7290@shmartwunent.com?subject=${subject}&amp;body=${body}`;</p>
+<p class="p1">  });</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
